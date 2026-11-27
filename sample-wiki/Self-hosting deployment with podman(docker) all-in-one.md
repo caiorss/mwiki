@@ -99,13 +99,19 @@ podman pull ghcr.io/caiorss/mwiki:latest
 Obtain container image using docker.
 
 ```sh
-podman pull ghcr.io/caiorss/mwiki:latest
+docker pull ghcr.io/caiorss/mwiki:latest
 ```
 
-Obtain container image with specific version.
+Obtain container image with specific version using podman.
 
 ```sh
-pdoman pull ghcr.io/caiorss/mwiki:<TAGS>
+podman pull ghcr.io/caiorss/mwiki:<TAGS>
+```
+
+Obtain container image with specific version using docker.
+
+```sh
+docker pull ghcr.io/caiorss/mwiki:<TAGS>
 ```
 
 Possible tags:
